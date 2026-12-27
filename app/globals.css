@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #ffffff;
+  --color-sand: #ece3d2;
+  --color-ink: #1d241f;
+  --color-forest: #1f4d38;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+}
+body { @apply bg-paper text-ink font-sans; }
+h1,h2,h3 { @apply font-display tracking-tight; }
+:focus-visible { outline: 2px solid var(--color-forest); outline-offset: 3px; }
